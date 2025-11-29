@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1036217101878",
+    "project_id": "gymconnect-4c274",
+    "storage_bucket": "gymconnect-4c274.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1036217101878:android:861601a721302c3bb37297",
+        "android_client_info": {
+          "package_name": "com.gymconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1qweB77NB5Ye2NPiXKOQN-Gdfuyj6-Q8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

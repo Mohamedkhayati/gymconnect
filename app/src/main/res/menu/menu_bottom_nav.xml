@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_welcome"
+        android:title="Welcome"
+        android:icon="@drawable/ic_home" />
+
+    <item
+        android:id="@+id/nav_courses"
+        android:title="Courses"
+        android:icon="@drawable/ic_fitness_center" />
+
+    <item
+        android:id="@+id/nav_map"
+        android:title="Map"
+        android:icon="@drawable/ic_map" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:title="Profile"
+        android:icon="@drawable/ic_person" />
+
+</menu>

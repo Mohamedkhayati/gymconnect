@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">gymconnect</string>
+    <string name="google_maps_key" translatable="false">
+    AIzaSyB0Qm-uPHkPBfgC4mveifYBMuYRMipN96Q
+</string>
+
+</resources>
